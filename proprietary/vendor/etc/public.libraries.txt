@@ -19,4 +19,5 @@ librender_lib.so 64
 libffavc.so 64
 libarcsoft_dualcam_refocus_preview.so 64
 libarcsoft_beautyshot.so 64
+libcameradecision.so 64
 # @}
